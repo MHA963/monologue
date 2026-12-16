@@ -228,7 +228,9 @@ const HorizontalCarousel = () => {
             <div key={i} className="relative w-screen h-[100dvh] flex-shrink-0">
               <img 
                 src={slide.image} 
-                alt={slide.title} 
+                alt={slide.title}
+                loading="lazy"
+                decoding="async"
                 className="absolute inset-0 w-full h-full object-cover"
                 referrerPolicy="no-referrer"
               />
@@ -341,6 +343,8 @@ const StickyPinSection = () => {
                 key={i}
                 src={step.image}
                 alt={step.title}
+                loading="lazy"
+                decoding="async"
                 style={{ opacity, scale }}
                 className="absolute inset-0 w-full h-full object-cover"
                 referrerPolicy="no-referrer"
