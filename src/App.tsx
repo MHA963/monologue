@@ -461,7 +461,7 @@ const Footer = () => {
         </div>
       </div>
       
-      <div className="max-w-7xl mx-auto mt-16 md:mt-20 pt-8 border-t border-brand-red/5 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] md:text-xs opacity-40 uppercase tracking-widest font-bold text-center md:text-left">
+      <div className="max-w-7xl mx-auto mt-16 md:mt-20 pt-8 border-t border-brand-red/5 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] md:text-xs opacity-65 uppercase tracking-widest font-bold text-center md:text-left">
         <p>© 2024 Monologue AI. All rights reserved.</p>
         <div className="flex flex-wrap justify-center gap-6 md:gap-8">
           <a href="#">Terms of Service</a>
