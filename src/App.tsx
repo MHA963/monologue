@@ -131,7 +131,7 @@ const Hero = () => {
                 await audioManager.unlock();
                 audioManager.createTone(523.25, 0.4);
               }}
-              className="w-20 h-20 md:w-32 md:h-32 bg-brand-red text-brand-beige rounded-full flex items-center justify-center shadow-2xl shadow-brand-red/30 relative z-10"
+              className="w-20 h-20 md:w-32 md:h-32 bg-brand-red text-brand-beige rounded-full flex items-center justify-center shadow-sm border border-brand-red/20 relative z-10"
             >
               <Play size={28} fill="currentColor" className="ml-1 md:size-12" />
               
