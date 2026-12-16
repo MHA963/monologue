@@ -45,7 +45,7 @@ const Navbar = ({ isVisible }: { isVisible: boolean }) => {
           <a href="#features" className="hover:opacity-60 transition-opacity">Features</a>
           <a href="#how-it-works" className="hover:opacity-60 transition-opacity">Process</a>
           <a href="#pricing" className="hover:opacity-60 transition-opacity">Pricing</a>
-          <button className="px-5 py-2.5 bg-brand-red text-brand-beige rounded-full hover:scale-105 transition-transform">
+          <button className="px-5 py-2.5 bg-brand-red text-brand-beige rounded-lg hover:bg-brand-red/90 transition-colors duration-150">
             Get Started
           </button>
         </div>
@@ -65,7 +65,7 @@ const Navbar = ({ isVisible }: { isVisible: boolean }) => {
           <a href="#features" onClick={() => setIsOpen(false)}>Features</a>
           <a href="#how-it-works" onClick={() => setIsOpen(false)}>Process</a>
           <a href="#pricing" onClick={() => setIsOpen(false)}>Pricing</a>
-          <button className="w-full py-3 bg-brand-red text-brand-beige rounded-full">
+          <button className="w-full py-3 bg-brand-red text-brand-beige rounded-lg">
             Get Started
           </button>
         </motion.div>
