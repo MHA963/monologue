@@ -5,6 +5,8 @@
   --color-brand-red: #4a0404;
   --color-brand-beige: #fdf6e3;
   --color-brand-beige-dark: #e6dfc8;
+  --color-brand-surface: #f5ecd6;
+  --color-brand-border: rgba(74, 4, 4, 0.14);
   
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Outfit", sans-serif;
