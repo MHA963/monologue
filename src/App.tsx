@@ -320,7 +320,7 @@ const StickyPinSection = () => {
                     </span>
                     <h3 className="text-2xl md:text-3xl font-bold">{step.title}</h3>
                   </div>
-                  <p className="text-base md:text-xl opacity-70 leading-relaxed px-4 md:px-0">
+                  <p className="text-base md:text-xl opacity-80 leading-relaxed px-4 md:px-0">
                     {step.description}
                   </p>
                 </motion.div>
@@ -329,7 +329,7 @@ const StickyPinSection = () => {
           </div>
         </div>
 
-        <div className="w-full md:w-1/2 h-[300px] sm:h-[400px] md:h-[600px] relative rounded-2xl md:rounded-3xl overflow-hidden bg-brand-red/5">
+        <div className="w-full md:w-1/2 h-[300px] sm:h-[400px] md:h-[600px] relative rounded-xl overflow-hidden bg-brand-red/5 border border-brand-red/15">
           {steps.map((step, i) => {
             const start = i / steps.length;
             const end = (i + 1) / steps.length;
