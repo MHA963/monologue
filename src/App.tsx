@@ -118,7 +118,7 @@ const Hero = () => {
           className="flex justify-center mt-4 md:mt-8"
         >
           <div 
-            className="flex flex-col md:flex-row items-center gap-4 md:gap-6 cursor-pointer group"
+            className="flex flex-col md:flex-row items-center gap-4 md:gap-6 cursor-pointer group min-h-[44px]"
             onMouseEnter={() => setIsHovered(true)}
             onMouseLeave={() => setIsHovered(false)}
           >
