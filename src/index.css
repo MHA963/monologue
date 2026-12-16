@@ -13,6 +13,9 @@
 }
 
 @layer base {
+  html {
+    scroll-padding-top: 5.5rem;
+  }
   body {
     @apply bg-brand-beige text-brand-red selection:bg-brand-red selection:text-brand-beige;
     font-feature-settings: "ss01", "ss02", "cv01", "cv02";
