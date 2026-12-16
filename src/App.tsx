@@ -179,27 +179,7 @@ const Hero = () => {
         </motion.div>
       </motion.div>
 
-      {/* Background Decorative Elements */}
-      <div className="absolute inset-0 -z-10 pointer-events-none">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-brand-red/5 rounded-full blur-3xl" />
-        <motion.div 
-          animate={{ 
-            rotate: 360,
-            scale: [1, 1.1, 1],
-          }}
-          transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-          className="absolute top-1/4 -right-20 w-96 h-96 border border-brand-red/10 rounded-full"
-        />
-        <motion.div 
-          animate={{ 
-            rotate: -360,
-            scale: [1, 1.2, 1],
-          }}
-          transition={{ duration: 25, repeat: Infinity, ease: "linear" }}
-          className="absolute bottom-1/4 -left-20 w-[500px] h-[500px] border border-brand-red/5 rounded-full"
-        />
-      </div>
-    </section>
+      </section>
   );
 };
 
