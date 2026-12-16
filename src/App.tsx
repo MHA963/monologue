@@ -413,7 +413,7 @@ const CTA = () => {
 
 const Footer = () => {
   return (
-    <footer className="py-12 md:py-20 px-6 border-t border-brand-red/10">
+    <footer className="py-12 md:py-16 px-6 border-t border-brand-red/10">
       <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 md:gap-12">
         <div className="sm:col-span-2">
           <div className="flex items-center gap-2 mb-6">
@@ -441,7 +441,7 @@ const Footer = () => {
         <div className="grid grid-cols-2 gap-8 sm:contents">
           <div>
             <h4 className="font-bold mb-6 text-sm uppercase tracking-wider">Product</h4>
-            <ul className="space-y-4 opacity-60 text-sm">
+            <ul className="space-y-4 opacity-75 text-sm">
               <li><a href="#" className="hover:text-brand-red transition-colors">Features</a></li>
               <li><a href="#" className="hover:text-brand-red transition-colors">Voices</a></li>
               <li><a href="#" className="hover:text-brand-red transition-colors">API</a></li>
@@ -451,7 +451,7 @@ const Footer = () => {
 
           <div>
             <h4 className="font-bold mb-6 text-sm uppercase tracking-wider">Company</h4>
-            <ul className="space-y-4 opacity-60 text-sm">
+            <ul className="space-y-4 opacity-75 text-sm">
               <li><a href="#" className="hover:text-brand-red transition-colors">About</a></li>
               <li><a href="#" className="hover:text-brand-red transition-colors">Blog</a></li>
               <li><a href="#" className="hover:text-brand-red transition-colors">Careers</a></li>
@@ -461,7 +461,7 @@ const Footer = () => {
         </div>
       </div>
       
-      <div className="max-w-7xl mx-auto mt-16 md:mt-20 pt-8 border-t border-brand-red/5 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] md:text-xs opacity-65 uppercase tracking-widest font-bold text-center md:text-left">
+      <div className="max-w-7xl mx-auto mt-12 md:mt-16 pt-8 border-t border-brand-red/5 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] md:text-xs opacity-65 uppercase tracking-widest font-bold text-center md:text-left">
         <p>© 2024 Monologue AI. All rights reserved.</p>
         <div className="flex flex-wrap justify-center gap-6 md:gap-8">
           <a href="#">Terms of Service</a>
