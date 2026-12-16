@@ -297,7 +297,7 @@ const StickyPinSection = () => {
 
   return (
     <section ref={containerRef} id="how-it-works" className="relative h-[300vh]">
-      <div className="sticky top-0 h-[100dvh] flex flex-col md:flex-row items-center justify-center gap-8 md:gap-12 px-4 md:px-6 overflow-hidden">
+      <div className="sticky top-0 h-[100dvh] flex flex-col md:flex-row items-center justify-center gap-8 lg:gap-12 px-4 md:px-6 overflow-hidden">
         <div className="w-full md:w-1/2 max-w-xl text-center md:text-left">
           <h2 className="text-3xl sm:text-4xl md:text-6xl font-bold mb-8 md:mb-12">The workflow of <br /> the future.</h2>
           
@@ -329,7 +329,7 @@ const StickyPinSection = () => {
           </div>
         </div>
 
-        <div className="w-full md:w-1/2 h-[300px] sm:h-[400px] md:h-[600px] relative rounded-xl overflow-hidden bg-brand-red/5 border border-brand-red/15">
+        <div className="w-full md:w-1/2 h-[300px] sm:h-[400px] md:h-[520px] relative rounded-xl overflow-hidden bg-brand-red/5 border border-brand-red/15">
           {steps.map((step, i) => {
             const start = i / steps.length;
             const end = (i + 1) / steps.length;
