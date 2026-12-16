@@ -355,7 +355,7 @@ const StickyPinSection = () => {
 
 const Testimonial = ({ id }: { id?: string }) => {
   return (
-    <section id={id} className="py-20 md:py-32 px-4 md:px-6 bg-brand-red text-brand-beige overflow-hidden">
+    <section id={id} className="py-16 md:py-24 px-4 md:px-6 bg-brand-red text-brand-beige overflow-hidden">
       <div className="max-w-7xl mx-auto flex flex-col items-center text-center">
         <motion.div
           initial={{ opacity: 0, scale: 0.9 }}
@@ -391,7 +391,7 @@ const Testimonial = ({ id }: { id?: string }) => {
 
 const CTA = () => {
   return (
-    <section className="py-24 md:py-40 px-4 md:px-6 text-center relative overflow-hidden">
+    <section className="py-20 md:py-28 px-4 md:px-6 text-center relative overflow-hidden">
       <div className="max-w-4xl mx-auto relative z-10">
         <h2 className="text-4xl sm:text-5xl md:text-8xl font-bold mb-6 md:mb-8 tracking-tighter">Ready to be heard?</h2>
         <p className="text-lg md:text-xl opacity-70 mb-8 md:mb-12 max-w-2xl mx-auto px-4">
