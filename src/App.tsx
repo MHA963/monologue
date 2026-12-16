@@ -106,7 +106,7 @@ const Hero = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4, ease: "easeOut" }}
-          className="text-base md:text-xl max-w-2xl mx-auto mb-8 md:mb-12 opacity-80 text-balance px-4"
+          className="text-base md:text-xl max-w-2xl mx-auto mb-8 md:mb-12 opacity-90 text-balance px-4"
         >
           Monologue uses advanced neural synthesis to transform written words into hyper-realistic audio that captures emotion, nuance, and rhythm.
         </motion.p>
@@ -384,7 +384,7 @@ const Testimonial = ({ id }: { id?: string }) => {
             />
             <div className="text-left">
               <p className="font-bold text-lg md:text-xl">Sarah Jenkins</p>
-              <p className="opacity-60 text-sm md:text-base">Director of Content, AudioFlow</p>
+              <p className="opacity-75 text-sm md:text-base">Director of Content, AudioFlow</p>
             </div>
           </div>
         </motion.div>
