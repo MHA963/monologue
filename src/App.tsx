@@ -45,7 +45,7 @@ const Navbar = ({ isVisible }: { isVisible: boolean }) => {
           <a href="#features" className="hover:opacity-60 transition-opacity">Features</a>
           <a href="#how-it-works" className="hover:opacity-60 transition-opacity">Process</a>
           <a href="#pricing" className="hover:opacity-60 transition-opacity">Pricing</a>
-          <button className="px-5 py-2.5 bg-brand-red text-brand-beige rounded-full hover:scale-105 transition-transform">
+          <button className="px-5 py-2.5 bg-brand-red text-brand-beige rounded-lg hover:bg-brand-red/90 transition-colors duration-150">
             Get Started
           </button>
         </div>
@@ -65,7 +65,7 @@ const Navbar = ({ isVisible }: { isVisible: boolean }) => {
           <a href="#features" onClick={() => setIsOpen(false)}>Features</a>
           <a href="#how-it-works" onClick={() => setIsOpen(false)}>Process</a>
           <a href="#pricing" onClick={() => setIsOpen(false)}>Pricing</a>
-          <button className="w-full py-3 bg-brand-red text-brand-beige rounded-full">
+          <button className="w-full py-3 bg-brand-red text-brand-beige rounded-lg">
             Get Started
           </button>
         </motion.div>
@@ -106,7 +106,7 @@ const Hero = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4, ease: "easeOut" }}
-          className="text-base md:text-xl max-w-2xl mx-auto mb-8 md:mb-12 opacity-80 text-balance px-4"
+          className="text-base md:text-xl max-w-2xl mx-auto mb-8 md:mb-12 opacity-90 text-balance px-4"
         >
           Monologue uses advanced neural synthesis to transform written words into hyper-realistic audio that captures emotion, nuance, and rhythm.
         </motion.p>
@@ -118,7 +118,7 @@ const Hero = () => {
           className="flex justify-center mt-4 md:mt-8"
         >
           <div 
-            className="flex flex-col md:flex-row items-center gap-4 md:gap-6 cursor-pointer group"
+            className="flex flex-col md:flex-row items-center gap-4 md:gap-6 cursor-pointer group min-h-[44px]"
             onMouseEnter={() => setIsHovered(true)}
             onMouseLeave={() => setIsHovered(false)}
           >
@@ -131,7 +131,7 @@ const Hero = () => {
                 await audioManager.unlock();
                 audioManager.createTone(523.25, 0.4);
               }}
-              className="w-20 h-20 md:w-32 md:h-32 bg-brand-red text-brand-beige rounded-full flex items-center justify-center shadow-2xl shadow-brand-red/30 relative z-10"
+              className="w-20 h-20 md:w-32 md:h-32 bg-brand-red text-brand-beige rounded-full flex items-center justify-center shadow-sm border border-brand-red/20 relative z-10"
             >
               <Play size={28} fill="currentColor" className="ml-1 md:size-12" />
               
@@ -179,27 +179,7 @@ const Hero = () => {
         </motion.div>
       </motion.div>
 
-      {/* Background Decorative Elements */}
-      <div className="absolute inset-0 -z-10 pointer-events-none">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-brand-red/5 rounded-full blur-3xl" />
-        <motion.div 
-          animate={{ 
-            rotate: 360,
-            scale: [1, 1.1, 1],
-          }}
-          transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-          className="absolute top-1/4 -right-20 w-96 h-96 border border-brand-red/10 rounded-full"
-        />
-        <motion.div 
-          animate={{ 
-            rotate: -360,
-            scale: [1, 1.2, 1],
-          }}
-          transition={{ duration: 25, repeat: Infinity, ease: "linear" }}
-          className="absolute bottom-1/4 -left-20 w-[500px] h-[500px] border border-brand-red/5 rounded-full"
-        />
-      </div>
-    </section>
+      </section>
   );
 };
 
@@ -216,7 +196,7 @@ const HorizontalCarousel = () => {
     {
       title: "Neural Voice Cloning",
       description: "Clone any voice with just 30 seconds of audio. Perfect for personalized branding and consistent narration.",
-      image: "https://picsum.photos/seed/monovoice1/1920/1080"
+      image: "https://picsum.photos/seed/audio-wave-01/1920/1080"
     },
     {
       title: "Emotional Inflection",
@@ -248,11 +228,13 @@ const HorizontalCarousel = () => {
             <div key={i} className="relative w-screen h-[100dvh] flex-shrink-0">
               <img 
                 src={slide.image} 
-                alt={slide.title} 
+                alt={slide.title}
+                loading="lazy"
+                decoding="async"
                 className="absolute inset-0 w-full h-full object-cover"
                 referrerPolicy="no-referrer"
               />
-              <div className="absolute inset-0 bg-gradient-to-b from-brand-red/70 via-brand-red/50 to-brand-red/90 flex flex-col items-center justify-center text-center px-4 md:px-6">
+              <div className="absolute inset-0 bg-brand-red/90 flex flex-col items-center justify-center text-center px-4 md:px-6">
                 <div className="max-w-5xl">
                   <motion.h2 
                     initial={{ opacity: 0, y: 40 }}
@@ -273,7 +255,7 @@ const HorizontalCarousel = () => {
                 </div>
                 
                 <div className="absolute bottom-10 md:bottom-20 left-1/2 -translate-x-1/2 flex items-center gap-4">
-                  <span className="text-brand-beige/40 text-xs md:text-sm font-mono tracking-widest uppercase">0{i + 1} / 05</span>
+                  <span className="text-brand-beige/75 text-xs md:text-sm font-mono tracking-widest uppercase">0{i + 1} / 05</span>
                   <div className="w-24 md:w-32 h-[1px] bg-brand-beige/20 relative">
                     <motion.div 
                       className="absolute top-0 left-0 h-full bg-brand-beige"
@@ -317,7 +299,7 @@ const StickyPinSection = () => {
 
   return (
     <section ref={containerRef} id="how-it-works" className="relative h-[300vh]">
-      <div className="sticky top-0 h-[100dvh] flex flex-col md:flex-row items-center justify-center gap-8 md:gap-12 px-4 md:px-6 overflow-hidden">
+      <div className="sticky top-0 h-[100dvh] flex flex-col md:flex-row items-center justify-center gap-8 lg:gap-12 px-4 md:px-6 overflow-hidden">
         <div className="w-full md:w-1/2 max-w-xl text-center md:text-left">
           <h2 className="text-3xl sm:text-4xl md:text-6xl font-bold mb-8 md:mb-12">The workflow of <br /> the future.</h2>
           
@@ -340,7 +322,7 @@ const StickyPinSection = () => {
                     </span>
                     <h3 className="text-2xl md:text-3xl font-bold">{step.title}</h3>
                   </div>
-                  <p className="text-base md:text-xl opacity-70 leading-relaxed px-4 md:px-0">
+                  <p className="text-base md:text-xl opacity-80 leading-relaxed px-4 md:px-0">
                     {step.description}
                   </p>
                 </motion.div>
@@ -349,7 +331,7 @@ const StickyPinSection = () => {
           </div>
         </div>
 
-        <div className="w-full md:w-1/2 h-[300px] sm:h-[400px] md:h-[600px] relative rounded-2xl md:rounded-3xl overflow-hidden bg-brand-red/5">
+        <div className="w-full md:w-1/2 h-[300px] sm:h-[400px] md:h-[520px] relative rounded-xl overflow-hidden bg-brand-red/5 border border-brand-red/15">
           {steps.map((step, i) => {
             const start = i / steps.length;
             const end = (i + 1) / steps.length;
@@ -361,6 +343,8 @@ const StickyPinSection = () => {
                 key={i}
                 src={step.image}
                 alt={step.title}
+                loading="lazy"
+                decoding="async"
                 style={{ opacity, scale }}
                 className="absolute inset-0 w-full h-full object-cover"
                 referrerPolicy="no-referrer"
@@ -375,7 +359,7 @@ const StickyPinSection = () => {
 
 const Testimonial = ({ id }: { id?: string }) => {
   return (
-    <section id={id} className="py-20 md:py-32 px-4 md:px-6 bg-brand-red text-brand-beige overflow-hidden">
+    <section id={id} className="py-16 md:py-24 px-4 md:px-6 bg-brand-red text-brand-beige overflow-hidden">
       <div className="max-w-7xl mx-auto flex flex-col items-center text-center">
         <motion.div
           initial={{ opacity: 0, scale: 0.9 }}
@@ -394,13 +378,15 @@ const Testimonial = ({ id }: { id?: string }) => {
           <div className="flex items-center justify-center gap-3 md:gap-4">
             <img 
               src="https://picsum.photos/seed/avatar/100/100" 
-              alt="Avatar" 
+              alt="Avatar"
+              loading="lazy"
+              decoding="async" 
               className="w-12 h-12 md:w-16 md:h-16 rounded-full border-2 border-brand-beige/20"
               referrerPolicy="no-referrer"
             />
             <div className="text-left">
               <p className="font-bold text-lg md:text-xl">Sarah Jenkins</p>
-              <p className="opacity-60 text-sm md:text-base">Director of Content, AudioFlow</p>
+              <p className="opacity-75 text-sm md:text-base">Director of Content, AudioFlow</p>
             </div>
           </div>
         </motion.div>
@@ -411,34 +397,29 @@ const Testimonial = ({ id }: { id?: string }) => {
 
 const CTA = () => {
   return (
-    <section className="py-24 md:py-40 px-4 md:px-6 text-center relative overflow-hidden">
+    <section className="py-20 md:py-28 px-4 md:px-6 text-center relative overflow-hidden">
       <div className="max-w-4xl mx-auto relative z-10">
         <h2 className="text-4xl sm:text-5xl md:text-8xl font-bold mb-6 md:mb-8 tracking-tighter">Ready to be heard?</h2>
         <p className="text-lg md:text-xl opacity-70 mb-8 md:mb-12 max-w-2xl mx-auto px-4">
           Join 50,000+ creators, podcasters, and developers who are building the future of audio with Monologue.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center px-6">
-          <button className="px-8 md:px-10 py-4 md:py-5 bg-brand-red text-brand-beige rounded-full text-base md:text-lg font-bold hover:scale-105 transition-transform">
+          <button className="px-8 py-4 bg-brand-red text-brand-beige rounded-lg text-base md:text-lg font-semibold hover:bg-brand-red/90 transition-colors duration-150">
             Get Started for Free
           </button>
-          <button className="px-8 md:px-10 py-4 md:py-5 border border-brand-red/20 rounded-full text-base md:text-lg font-bold hover:bg-brand-red/5 transition-colors">
+          <button className="px-8 py-4 border border-brand-red/25 rounded-lg text-base md:text-lg font-semibold hover:bg-brand-red/5 transition-colors duration-150">
             Contact Sales
           </button>
         </div>
       </div>
       
-      {/* Background Blobs */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full -z-10 opacity-30">
-        <div className="absolute top-0 left-1/4 w-64 md:w-96 h-64 md:h-96 bg-brand-red/10 rounded-full blur-3xl animate-pulse" />
-        <div className="absolute bottom-0 right-1/4 w-64 md:w-96 h-64 md:h-96 bg-brand-red/10 rounded-full blur-3xl animate-pulse delay-1000" />
-      </div>
-    </section>
+      </section>
   );
 };
 
 const Footer = () => {
   return (
-    <footer className="py-12 md:py-20 px-6 border-t border-brand-red/10">
+    <footer className="py-12 md:py-16 px-6 border-t border-brand-red/10">
       <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 md:gap-12">
         <div className="sm:col-span-2">
           <div className="flex items-center gap-2 mb-6">
@@ -466,7 +447,7 @@ const Footer = () => {
         <div className="grid grid-cols-2 gap-8 sm:contents">
           <div>
             <h4 className="font-bold mb-6 text-sm uppercase tracking-wider">Product</h4>
-            <ul className="space-y-4 opacity-60 text-sm">
+            <ul className="space-y-4 opacity-75 text-sm">
               <li><a href="#" className="hover:text-brand-red transition-colors">Features</a></li>
               <li><a href="#" className="hover:text-brand-red transition-colors">Voices</a></li>
               <li><a href="#" className="hover:text-brand-red transition-colors">API</a></li>
@@ -476,7 +457,7 @@ const Footer = () => {
 
           <div>
             <h4 className="font-bold mb-6 text-sm uppercase tracking-wider">Company</h4>
-            <ul className="space-y-4 opacity-60 text-sm">
+            <ul className="space-y-4 opacity-75 text-sm">
               <li><a href="#" className="hover:text-brand-red transition-colors">About</a></li>
               <li><a href="#" className="hover:text-brand-red transition-colors">Blog</a></li>
               <li><a href="#" className="hover:text-brand-red transition-colors">Careers</a></li>
@@ -486,7 +467,7 @@ const Footer = () => {
         </div>
       </div>
       
-      <div className="max-w-7xl mx-auto mt-16 md:mt-20 pt-8 border-t border-brand-red/5 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] md:text-xs opacity-40 uppercase tracking-widest font-bold text-center md:text-left">
+      <div className="max-w-7xl mx-auto mt-12 md:mt-16 pt-8 border-t border-brand-red/5 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] md:text-xs opacity-65 uppercase tracking-widest font-bold text-center md:text-left">
         <p>© 2024 Monologue AI. All rights reserved.</p>
         <div className="flex flex-wrap justify-center gap-6 md:gap-8">
           <a href="#">Terms of Service</a>
