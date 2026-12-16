@@ -232,7 +232,7 @@ const HorizontalCarousel = () => {
                 className="absolute inset-0 w-full h-full object-cover"
                 referrerPolicy="no-referrer"
               />
-              <div className="absolute inset-0 bg-gradient-to-b from-brand-red/70 via-brand-red/50 to-brand-red/90 flex flex-col items-center justify-center text-center px-4 md:px-6">
+              <div className="absolute inset-0 bg-brand-red/90 flex flex-col items-center justify-center text-center px-4 md:px-6">
                 <div className="max-w-5xl">
                   <motion.h2 
                     initial={{ opacity: 0, y: 40 }}
@@ -253,7 +253,7 @@ const HorizontalCarousel = () => {
                 </div>
                 
                 <div className="absolute bottom-10 md:bottom-20 left-1/2 -translate-x-1/2 flex items-center gap-4">
-                  <span className="text-brand-beige/40 text-xs md:text-sm font-mono tracking-widest uppercase">0{i + 1} / 05</span>
+                  <span className="text-brand-beige/75 text-xs md:text-sm font-mono tracking-widest uppercase">0{i + 1} / 05</span>
                   <div className="w-24 md:w-32 h-[1px] bg-brand-beige/20 relative">
                     <motion.div 
                       className="absolute top-0 left-0 h-full bg-brand-beige"
