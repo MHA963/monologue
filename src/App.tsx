@@ -398,21 +398,16 @@ const CTA = () => {
           Join 50,000+ creators, podcasters, and developers who are building the future of audio with Monologue.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center px-6">
-          <button className="px-8 md:px-10 py-4 md:py-5 bg-brand-red text-brand-beige rounded-full text-base md:text-lg font-bold hover:scale-105 transition-transform">
+          <button className="px-8 py-4 bg-brand-red text-brand-beige rounded-lg text-base md:text-lg font-semibold hover:bg-brand-red/90 transition-colors duration-150">
             Get Started for Free
           </button>
-          <button className="px-8 md:px-10 py-4 md:py-5 border border-brand-red/20 rounded-full text-base md:text-lg font-bold hover:bg-brand-red/5 transition-colors">
+          <button className="px-8 py-4 border border-brand-red/25 rounded-lg text-base md:text-lg font-semibold hover:bg-brand-red/5 transition-colors duration-150">
             Contact Sales
           </button>
         </div>
       </div>
       
-      {/* Background Blobs */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full -z-10 opacity-30">
-        <div className="absolute top-0 left-1/4 w-64 md:w-96 h-64 md:h-96 bg-brand-red/10 rounded-full blur-3xl animate-pulse" />
-        <div className="absolute bottom-0 right-1/4 w-64 md:w-96 h-64 md:h-96 bg-brand-red/10 rounded-full blur-3xl animate-pulse delay-1000" />
-      </div>
-    </section>
+      </section>
   );
 };
 
