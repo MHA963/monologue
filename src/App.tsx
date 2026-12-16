@@ -378,7 +378,9 @@ const Testimonial = ({ id }: { id?: string }) => {
           <div className="flex items-center justify-center gap-3 md:gap-4">
             <img 
               src="https://picsum.photos/seed/avatar/100/100" 
-              alt="Avatar" 
+              alt="Avatar"
+              loading="lazy"
+              decoding="async" 
               className="w-12 h-12 md:w-16 md:h-16 rounded-full border-2 border-brand-beige/20"
               referrerPolicy="no-referrer"
             />
