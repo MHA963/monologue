@@ -196,7 +196,7 @@ const HorizontalCarousel = () => {
     {
       title: "Neural Voice Cloning",
       description: "Clone any voice with just 30 seconds of audio. Perfect for personalized branding and consistent narration.",
-      image: "https://picsum.photos/seed/monovoice1/1920/1080"
+      image: "https://picsum.photos/seed/audio-wave-01/1920/1080"
     },
     {
       title: "Emotional Inflection",
