@@ -29,7 +29,7 @@
   }
   
   .glass {
-    @apply backdrop-blur-md bg-brand-beige/70 border-b border-brand-red/10;
+    @apply bg-brand-beige border-b border-brand-red/15;
   }
 }
 
